@@ -1,0 +1,20 @@
+{
+  "name": "digital-signature-system",
+  "version": "1.0.0",
+  "description": "基于区块链的数字签约管理系统",
+  "main": "truffle-config.js",
+  "scripts": {
+    "compile": "truffle compile",
+    "migrate": "truffle migrate",
+    "test": "truffle test",
+    "dev": "lite-server --baseDir=src"
+  },
+  "dependencies": {
+    "@truffle/contract": "^4.5.0",
+    "web3": "^1.7.0"
+  },
+  "devDependencies": {
+    "truffle": "^5.5.0",
+    "lite-server": "^2.6.1"
+  }
+}
